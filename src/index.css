@@ -348,9 +348,3 @@
     opacity: 0.32;
   }
 }
-
-#base44-edit-badge,
-#base44-badge,
-.base44-badge {
-  display: none !important;
-}
