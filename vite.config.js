@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import base44 from "@base44/vite-plugin";
 import { nitro } from "nitro/vite";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
@@ -40,6 +41,11 @@ const BROWSER_PREBUNDLE = [
 ];
 
 export default defineConfig({
+  resolve: {
+    alias: {
+      "cloudflare:workers": fileURLToPath(new URL("./src/lib/cloudflare-workers-compat.js", import.meta.url)),
+    },
+  },
   optimizeDeps: {
     include: [...PREBUNDLE, ...BROWSER_PREBUNDLE],
   },
