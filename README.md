@@ -45,8 +45,8 @@ This project uses the Base44 SDK. When deploying it outside Base44, add the foll
 environment variables in **Vercel → Project Settings → Environment Variables** for
 Production (and Preview/Development if those deployments also need Base44):
 
-- `VITE_BASE44_APP_ID`: the app ID from the Base44 app settings.
-- `VITE_BASE44_APP_BASE_URL`: the Base44 app's base URL.
+- `VITE_BASE44_APP_ID`: `6b083b7baf32f0c1faf910ee`
+- `VITE_BASE44_APP_BASE_URL`: `https://zyx2k.base44.app`
 
 Use the values from the actual Base44 app. Do not use the placeholder values in
 `.env.example`. After saving the variables, redeploy so Vite can include them in
